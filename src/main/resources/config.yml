@@ -1,0 +1,10 @@
+Message:
+  Chat: "%luckperms_prefix% %player_name% %luckperms_suffix%&f: !msg"
+  Join: "&8[&a+&8] %luckperms_prefix% %player_name% %luckperms_suffix%"
+  Quit: "&8[&c-&8] %luckperms_prefix% %player_name% %luckperms_suffix%"
+
+RecurringReward:
+  # Tick
+  Delay: 1200 # 20Tick * 60s
+  # Tick
+  Speed: 12000 # 20Tick * 60s * 10min

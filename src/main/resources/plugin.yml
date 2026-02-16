@@ -1,0 +1,7 @@
+name: IrinaExtend
+version: '${version}'
+build-time: '${buildTime}'
+main: cn.irina.extend.Main
+api-version: '1.8.8'
+authors: [ Irina ]
+website: irina.asia
